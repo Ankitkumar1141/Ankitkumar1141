@@ -36,11 +36,11 @@ A LangGraph conversational agent with a Pydantic-validated intent router that se
 - Per-thread SQLite checkpointing, response streaming with a live tool-status UI, and LangSmith tracing
 - `Python` `LangGraph` `LangChain` `MCP` `FastAPI` `Streamlit` `Mistral AI`
 
-### [Churn Modelling](https://github.com/Ankitkumar1141/Churn-modelling)
-An end-to-end churn prediction pipeline on 10,000 relational customer records, benchmarking 8 algorithms with Optuna tuning.
-- 0.84 ROC-AUC, with minority-class recall raised to 75.7% after handling 36% missing balances and a 4:1 class imbalance
-- Experiments tracked in MLflow, predictions served via FastAPI in Docker
-- `Python` `XGBoost` `LightGBM` `scikit-learn` `Optuna` `MLflow` `FastAPI` `Docker`
+### [BhashaRoute-AI](https://github.com/Ankitkumar1141/BhashaRoute-AI)
+BhashaRoute AI suggests the right support queue for banking complaints in English, Hindi, and Hinglish.
+- Built BhashaRoute AI, a multilingual banking complaint classifier supporting English, Hindi and Hinglish across six support categories.
+- Fine-tuned Qwen3.5-2B using LoRA, achieving 93.75% accuracy across 240 synthetic cases and 97.5% unauthorized transaction recall.
+- `Python` `Qwen3.5-2B` `LoRA` `PyTorch` `Hugging Face Transformers` `scikit-learn` `FastAPI` `Docker` `Prometheus` `GitHub Actions` `Adaption` `Kaggle`
 
 ---
 
