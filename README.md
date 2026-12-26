@@ -89,6 +89,7 @@ BhashaRoute AI suggests the right support queue for banking complaints in Englis
 
 - Google Cloud ML Specialization (Vertex AI)
 - Deep Learning and NLP Specializations (Coursera)
+- Build with Codex– OpenAI & GeeksforGeeks
 
 ---
 
